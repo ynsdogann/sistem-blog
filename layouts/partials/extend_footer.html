@@ -1,0 +1,15 @@
+<script>
+// Sağ tık menüsünü ve temel seçimi engelle
+document.addEventListener('contextmenu', function (e) {
+  e.preventDefault();
+}, { capture: true });
+
+['copy', 'cut', 'selectstart'].forEach(function (evt) {
+  document.addEventListener(evt, function (e) {
+    // Kod blokları ve form alanlarında kopyalamaya izin ver
+    if (e.target.closest('input, textarea, pre, code, .copy-enabled')) return;
+    e.preventDefault();
+  }, { capture: true });
+});
+</script>
+

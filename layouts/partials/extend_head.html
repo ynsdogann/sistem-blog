@@ -1,0 +1,29 @@
+<style>
+/* Metin seçimini kapatır; kod blokları ve form alanlarında kopyalamaya izin verir */
+body {
+  user-select: none;
+}
+input,
+textarea,
+pre,
+code,
+.copy-enabled {
+  user-select: text;
+}
+
+/* Basit, yarı saydam filigran */
+body::after {
+  content: 'Sistem Notları – ynsdogann';
+  position: fixed;
+  top: 35%;
+  left: 5%;
+  font-size: 42px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.08);
+  transform: rotate(-20deg);
+  pointer-events: none;
+  z-index: 9999;
+  letter-spacing: 2px;
+}
+</style>
+
