@@ -2,7 +2,7 @@
 title = 'PDF Kategori Listesi'
 date = '2025-12-12T00:00:00+03:00'
 categories = ['Arşiv']
-draft = false
+draft = true
 +++
 
 Aşağıdaki PDF notlarını konu başlıklarına göre grupladım. Dosyalar static/makaleler/ altındadır; bağlantılar doğrudan PDFlere gider.
