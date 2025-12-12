@@ -1,0 +1,42 @@
+baseURL = 'https://ynsdogann.github.io/sistem-blog/'
+languageCode = 'tr-tr'
+title = 'Sistem Mühendisi Notları'
+theme = 'PaperMod'
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowPostCategories = true
+  comments = false
+
+  homeInfoParams = { Title = 'Sistem Notları', Content = 'Günlük sistem/devops notları, ipuçları ve kısa rehberler.' }
+
+[[menu.main]]
+identifier = 'home'
+name = 'Anasayfa'
+url = '/'
+weight = 1
+
+[[menu.main]]
+identifier = 'posts'
+name = 'Notlar/Blog'
+url = '/posts/'
+weight = 2
+
+[[menu.main]]
+identifier = 'about'
+name = 'Hakkımda'
+url = '/about/'
+weight = 3
+
+[[menu.main]]
+identifier = 'categories'
+name = 'Kategoriler'
+url = '/categories/'
+weight = 4
