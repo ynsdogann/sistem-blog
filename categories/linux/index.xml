@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Linux on Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/categories/linux/</link>
+    <description>Recent content in Linux on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Fri, 12 Dec 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/categories/linux/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Linux Temel Komutlar</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linux-temel-komutlar/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linux-temel-komutlar/</guid>
+      <description>&lt;p&gt;Sık kullandığım temel Linux komutları için hızlı bir özet:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;ls&lt;/code&gt;, &lt;code&gt;cd&lt;/code&gt;, &lt;code&gt;pwd&lt;/code&gt;: Dizin gezinme ve listeleme.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;cat&lt;/code&gt;, &lt;code&gt;less&lt;/code&gt;, &lt;code&gt;tail -f&lt;/code&gt;: Dosya içeriği ve log takibi.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;grep&lt;/code&gt;, &lt;code&gt;find&lt;/code&gt;, &lt;code&gt;rg&lt;/code&gt;: Metin arama ve dosya bulma.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tar&lt;/code&gt;, &lt;code&gt;gzip&lt;/code&gt;, &lt;code&gt;zip&lt;/code&gt;: Arşiv ve sıkıştırma.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;systemctl&lt;/code&gt;, &lt;code&gt;journalctl&lt;/code&gt;: Servis yönetimi ve log inceleme.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;ss -tulnp&lt;/code&gt;, &lt;code&gt;nc&lt;/code&gt;, &lt;code&gt;curl&lt;/code&gt;: Ağ bağlantı testleri.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

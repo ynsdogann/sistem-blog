@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/</link>
+    <description>Recent content on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Fri, 12 Dec 2025 10:21:45 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nginx Kurulum Notları</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/nginx-kurulum-notlari/</link>
+      <pubDate>Fri, 12 Dec 2025 10:21:45 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/nginx-kurulum-notlari/</guid>
+      <description>&lt;p&gt;Nginx kurulumunda dikkat ettiğim temel adımların kısa özeti:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Paketlerin güncellenmesi ve Nginx kurulumu.&lt;/li&gt;
+&lt;li&gt;Servisin otomatik başlaması için enable edilmesi.&lt;/li&gt;
+&lt;li&gt;Varsayılan site yerine kendi site konfigürasyonumun eklenmesi.&lt;/li&gt;
+&lt;li&gt;Basit bir health-check ile servis doğrulaması.&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>Hakkımda</title>
+      <link>https://ynsdogann.github.io/sistem-blog/about/</link>
+      <pubDate>Fri, 12 Dec 2025 10:21:44 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/about/</guid>
+      <description>&lt;p&gt;Ben Kimim&lt;/p&gt;
+&lt;p&gt;Sistem mühendisliği alanındaki günlük notlarımı ve ipuçlarımı burada paylaşıyorum.&lt;/p&gt;
+&lt;p&gt;İletişim&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;E-posta: &lt;a href=&#34;mailto:doganyunuss@outlook.com.tr&#34;&gt;doganyunuss@outlook.com.tr&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;LinkedIn: &lt;a href=&#34;https://www.linkedin.com/in/yunusdogann/&#34;&gt;https://www.linkedin.com/in/yunusdogann/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;GitHub: &lt;a href=&#34;https://github.com/ynsdogann&#34;&gt;https://github.com/ynsdogann&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>LinkedIn Notlar</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linkedin-notlar/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linkedin-notlar/</guid>
+      <description>&lt;p&gt;LinkedIn profilimde paylaştığım kısa notlar ve öne çıkan başlıklar:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Günlük sistem/devops ipuçları.&lt;/li&gt;
+&lt;li&gt;Karşılaşılan incident’lardan çıkarımlar.&lt;/li&gt;
+&lt;li&gt;Otomasyon, gözlemlenebilirlik ve güvenlik pratikleri.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Daha fazlası için profilim:
+&lt;a href=&#34;https://www.linkedin.com/in/yunusdogann/&#34;&gt;https://www.linkedin.com/in/yunusdogann/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux Temel Komutlar</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linux-temel-komutlar/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linux-temel-komutlar/</guid>
+      <description>&lt;p&gt;Sık kullandığım temel Linux komutları için hızlı bir özet:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;ls&lt;/code&gt;, &lt;code&gt;cd&lt;/code&gt;, &lt;code&gt;pwd&lt;/code&gt;: Dizin gezinme ve listeleme.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;cat&lt;/code&gt;, &lt;code&gt;less&lt;/code&gt;, &lt;code&gt;tail -f&lt;/code&gt;: Dosya içeriği ve log takibi.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;grep&lt;/code&gt;, &lt;code&gt;find&lt;/code&gt;, &lt;code&gt;rg&lt;/code&gt;: Metin arama ve dosya bulma.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tar&lt;/code&gt;, &lt;code&gt;gzip&lt;/code&gt;, &lt;code&gt;zip&lt;/code&gt;: Arşiv ve sıkıştırma.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;systemctl&lt;/code&gt;, &lt;code&gt;journalctl&lt;/code&gt;: Servis yönetimi ve log inceleme.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;ss -tulnp&lt;/code&gt;, &lt;code&gt;nc&lt;/code&gt;, &lt;code&gt;curl&lt;/code&gt;: Ağ bağlantı testleri.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>PDF Kategori Listesi</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/pdf-kategori-listesi/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/pdf-kategori-listesi/</guid>
+      <description>&lt;p&gt;Aşağıdaki PDF notlarını konu başlıklarına göre grupladım. Dosyalar static/makaleler/ altındadır; bağlantılar doğrudan PDFlere gider.&lt;/p&gt;
+&lt;h2 id=&#34;ağ--switch--router&#34;&gt;Ağ / Switch / Router&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_zerinde_Temel_Komutlar_1712228584.pdf&#34;&gt;Cisco_Switch_zerinde_Temel_Komutlar_1712228584.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Switch_ve_Router_Temel_Ayarlar_1646070988.pdf&#34;&gt;Switch_ve_Router_Temel_Ayarlar_1646070988.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Switch_ve_Router_Temel_Ayarlar_1646071433.pdf&#34;&gt;Switch_ve_Router_Temel_Ayarlar_1646071433.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/dhcp_snooping_nedir_1705521343.pdf&#34;&gt;dhcp_snooping_nedir_1705521343.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf&#34;&gt;B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Router_AutoBackup_1717090760.pdf&#34;&gt;Cisco_Switch_Router_AutoBackup_1717090760.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1658908794.pdf&#34;&gt;Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1658908794.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1717090828.pdf&#34;&gt;Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1717090828.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf&#34;&gt;Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/For_Network_Engineers__1714365606.pdf&#34;&gt;For_Network_Engineers__1714365606.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/1725438535580.pdf&#34;&gt;1725438535580.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;firewall--vpn-fortigate-palo-alto-sophos-watchguard&#34;&gt;Firewall &amp;amp; VPN (Fortigate, Palo Alto, Sophos, WatchGuard)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/PALO_ALTO_FIREWALL_KURULUMU_1663243055.pdf&#34;&gt;PALO_ALTO_FIREWALL_KURULUMU_1663243055.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_1716213229.pdf&#34;&gt;Fortigate_1716213229.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Azure_Authentication_1717090794.pdf&#34;&gt;Fortigate_Azure_Authentication_1717090794.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1716377625.pdf&#34;&gt;Fortigate_Block_IP_1716377625.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1717090271.pdf&#34;&gt;Fortigate_Block_IP_1717090271.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1717091501.pdf&#34;&gt;Fortigate_Block_IP_1717091501.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Dual_ISP_ve_SDWAN_ile_ADVPN_1717090461.pdf&#34;&gt;Fortigate_Dual_ISP_ve_SDWAN_ile_ADVPN_1717090461.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_SDWAN_Site_to_Site_IPSEC_VPN_1717090490.pdf&#34;&gt;Fortigate_SDWAN_Site_to_Site_IPSEC_VPN_1717090490.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Site_to_Site_IPSEC_Aggregated_VPN_1717090647.pdf&#34;&gt;Fortigate_Site_to_Site_IPSEC_Aggregated_VPN_1717090647.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step1_1717090357.pdf&#34;&gt;Fortigate_Topology_Step1_1717090357.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step_2_1715588624.pdf&#34;&gt;Fortigate_Topology_Step_2_1715588624.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step_2_1717090337.pdf&#34;&gt;Fortigate_Topology_Step_2_1717090337.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step3_1715762062.pdf&#34;&gt;Fortigate_Topology_Step3_1715762062.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step3_1717091382.pdf&#34;&gt;Fortigate_Topology_Step3_1717091382.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Transparent_Mode_1715167208.pdf&#34;&gt;Fortigate_Transparent_Mode_1715167208.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Transparent_Mode_1717090378.pdf&#34;&gt;Fortigate_Transparent_Mode_1717090378.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortilink_1717090400.pdf&#34;&gt;Fortilink_1717090400.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/FortinetSecurityFabric_1717090420.pdf&#34;&gt;FortinetSecurityFabric_1717090420.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortinet_Remote_AP_1717090709.pdf&#34;&gt;Fortinet_Remote_AP_1717090709.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortinet_Remote_AP_1717090738.pdf&#34;&gt;Fortinet_Remote_AP_1717090738.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sophos_Geolocation_Rule_1717091075.pdf&#34;&gt;Sophos_Geolocation_Rule_1717091075.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sophos_NAT_1717091099.pdf&#34;&gt;Sophos_NAT_1717091099.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SOPHOS_VLAN_DHCP_POLICY_OLU_TURMA_1654718773.pdf&#34;&gt;SOPHOS_VLAN_DHCP_POLICY_OLU_TURMA_1654718773.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Watchguard_TplinkAC1200_S2S_VPN_1717091247.pdf&#34;&gt;Watchguard_TplinkAC1200_S2S_VPN_1717091247.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Watchguard_XTM25_to_M270_1717091189.pdf&#34;&gt;Watchguard_XTM25_to_M270_1717091189.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;güvenlik--izleme--sızma-testi&#34;&gt;Güvenlik / İzleme / Sızma Testi&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cyber%20threat%20Management.pdf&#34;&gt;Cyber threat Management.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Picus%20Acemey%20Ransomware.pdf&#34;&gt;Picus Acemey Ransomware.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&#34;&gt;Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/siberguvenlik-stratejisi.pdf&#34;&gt;siberguvenlik-stratejisi.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&#34;&gt;yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&#34;&gt;Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/temel-ag-sizma-testine-giris.pdf&#34;&gt;temel-ag-sizma-testine-giris.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SURICATA_KURULUM_1716195439.pdf&#34;&gt;SURICATA_KURULUM_1716195439.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&#34;&gt;WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;sanallaştırma--depolama--yedekleme&#34;&gt;Sanallaştırma / Depolama / Yedekleme&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf&#34;&gt;VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Vmware_zerine_QNAP_kurulumu_1717090981.pdf&#34;&gt;Vmware_zerine_QNAP_kurulumu_1717090981.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Vmware_zerine_Synology_kurulumu_1717090965.pdf&#34;&gt;Vmware_zerine_Synology_kurulumu_1717090965.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/IBM_FlashStorage_5200_Kurulumu_1717091220.pdf&#34;&gt;IBM_FlashStorage_5200_Kurulumu_1717091220.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Ibm_flashsystem_1717091200.pdf&#34;&gt;Ibm_flashsystem_1717091200.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090897.pdf&#34;&gt;Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090897.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090905.pdf&#34;&gt;Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090905.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Acronis_VM_Recovery_1717091119.pdf&#34;&gt;Acronis_VM_Recovery_1717091119.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Veeam_Backup_Validator_1704099605.pdf&#34;&gt;Veeam_Backup_Validator_1704099605.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;windows--active-directory&#34;&gt;Windows / Active Directory&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Active_Directory_Tier_Model_1667880767.pdf&#34;&gt;Active_Directory_Tier_Model_1667880767.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SBS2011_to_SRV2016_1717091169.pdf&#34;&gt;SBS2011_to_SRV2016_1717091169.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;e-posta--işbirliği--servisler&#34;&gt;E-posta / İşbirliği / Servisler&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/B_l_m3_Zimbra_B_l_m4_Samba4_B_l_m5_iRedMail_1717091023.pdf&#34;&gt;B_l_m3_Zimbra_B_l_m4_Samba4_B_l_m5_iRedMail_1717091023.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_8_Zimbra_AD_Entegrasyonu_1717090879.pdf&#34;&gt;Proje_K_s_m_8_Zimbra_AD_Entegrasyonu_1717090879.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_9_Nextcloud_Kurulumu_AD_Entegrasyonu_1717090862.pdf&#34;&gt;Proje_K_s_m_9_Nextcloud_Kurulumu_AD_Entegrasyonu_1717090862.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Unifi_Guest_Voucher_Uygulamas__1717091268.pdf&#34;&gt;Unifi_Guest_Voucher_Uygulamas__1717091268.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Unifi_Guest_Voucher_Uygulamas__1717091300.pdf&#34;&gt;Unifi_Guest_Voucher_Uygulamas__1717091300.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;linux--izleme--otomasyon&#34;&gt;Linux / İzleme / Otomasyon&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Juni0run_Linux_ile_mtihan__1669012292.pdf&#34;&gt;Juni0run_Linux_ile_mtihan__1669012292.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Juni0run_Linux_ile_mtihan__1669012299.pdf&#34;&gt;Juni0run_Linux_ile_mtihan__1669012299.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/linux_ubuntu_20_04_cockpit_kurulumu_1656361977.pdf&#34;&gt;linux_ubuntu_20_04_cockpit_kurulumu_1656361977.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/LIBRENMS_KURULUMU_1713246010.pdf&#34;&gt;LIBRENMS_KURULUMU_1713246010.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Python_H_zl_Bak_PDF_1667221991.pdf&#34;&gt;Python_H_zl_Bak_PDF_1667221991.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/YazbelPythonProgramlamaDiliBelgeleri.pdf&#34;&gt;YazbelPythonProgramlamaDiliBelgeleri.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Firmware_Update_1717091338.pdf&#34;&gt;Firmware_Update_1717091338.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;sql--veritabanı&#34;&gt;SQL / Veritabanı&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Microsoft_SQL_Server_Sistem_Veri_Tabanlar__1663407827.pdf&#34;&gt;Microsoft_SQL_Server_Sistem_Veri_Tabanlar__1663407827.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Performansl_T_SQL_Yaz_m_ve_ndeks_Kullan_m__1660206636.pdf&#34;&gt;Performansl_T_SQL_Yaz_m_ve_ndeks_Kullan_m__1660206636.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_El_Kitab__1665431088.pdf&#34;&gt;SQL_El_Kitab__1665431088.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_H_zl_Referans_1716196492.pdf&#34;&gt;SQL_H_zl_Referans_1716196492.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_Komutlar(1).pdf&#34;&gt;SQL_Komutlar(1).pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;rehber--genel&#34;&gt;Rehber / Genel&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/_Analisti_El_Kitab__1697131643.pdf&#34;&gt;_Analisti_El_Kitab__1697131643.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cyber%20threat%20Management.pdf&#34;&gt;Cyber threat Management.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Picus%20Acemey%20Ransomware.pdf&#34;&gt;Picus Acemey Ransomware.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Firmware_Update_1717091338.pdf&#34;&gt;Firmware_Update_1717091338.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/1725438535580.pdf&#34;&gt;1725438535580.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Unifi Guest Voucher Uygulamas  1717091268</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/unifi-guest-voucher-uygulamas-1717091268/</link>
+      <pubDate>Thu, 11 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/unifi-guest-voucher-uygulamas-1717091268/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Unifi_Guest_Voucher_Uygulamas__1717091268.pdf&#34;&gt;Unifi_Guest_Voucher_Uygulamas__1717091268.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SQL Komutlar(1)</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sql-komutlar-1/</link>
+      <pubDate>Wed, 10 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sql-komutlar-1/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_Komutlar(1).pdf&#34;&gt;SQL_Komutlar(1).pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft SQL Server Sistem Veri Tabanlar  1663407827</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/microsoft-sql-server-sistem-veri-tabanlar-1663407827/</link>
+      <pubDate>Tue, 09 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/microsoft-sql-server-sistem-veri-tabanlar-1663407827/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Microsoft_SQL_Server_Sistem_Veri_Tabanlar__1663407827.pdf&#34;&gt;Microsoft_SQL_Server_Sistem_Veri_Tabanlar__1663407827.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>For Network Engineers  1714365606</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/for-network-engineers-1714365606/</link>
+      <pubDate>Sun, 07 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/for-network-engineers-1714365606/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/For_Network_Engineers__1714365606.pdf&#34;&gt;For_Network_Engineers__1714365606.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Dual ISP ve SDWAN ile ADVPN 1717090461</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-dual-isp-ve-sdwan-ile-advpn-1717090461/</link>
+      <pubDate>Sun, 07 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-dual-isp-ve-sdwan-ile-advpn-1717090461/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Dual_ISP_ve_SDWAN_ile_ADVPN_1717090461.pdf&#34;&gt;Fortigate_Dual_ISP_ve_SDWAN_ile_ADVPN_1717090461.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>YÄ±kÄ±cÄ± SaldÄ±rÄ±lara KarÅŸÄ± Korunmak iÃ§in Proaktif HazÄ±rlÄ±k ve GÃ¼Ã§lendirme</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme/</link>
+      <pubDate>Sun, 07 Dec 2025 10:57:42 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&#34;&gt;yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Ã–zet: Bu dokÃ¼manÄ±n notlarÄ±nÄ± buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SQL El Kitab  1665431088</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sql-el-kitab-1665431088/</link>
+      <pubDate>Sat, 06 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sql-el-kitab-1665431088/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_El_Kitab__1665431088.pdf&#34;&gt;SQL_El_Kitab__1665431088.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Topology Step3 1715762062</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step3-1715762062/</link>
+      <pubDate>Sun, 30 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step3-1715762062/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step3_1715762062.pdf&#34;&gt;Fortigate_Topology_Step3_1715762062.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Proje K s m 9 Nextcloud Kurulumu AD Entegrasyonu 1717090862</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-9-nextcloud-kurulumu-ad-entegrasyonu-1717090862/</link>
+      <pubDate>Sun, 30 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-9-nextcloud-kurulumu-ad-entegrasyonu-1717090862/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_9_Nextcloud_Kurulumu_AD_Entegrasyonu_1717090862.pdf&#34;&gt;Proje_K_s_m_9_Nextcloud_Kurulumu_AD_Entegrasyonu_1717090862.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Topology Step3 1717091382</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step3-1717091382/</link>
+      <pubDate>Thu, 27 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step3-1717091382/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step3_1717091382.pdf&#34;&gt;Fortigate_Topology_Step3_1717091382.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>linux ubuntu 20 04 cockpit kurulumu 1656361977</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linux-ubuntu-20-04-cockpit-kurulumu-1656361977/</link>
+      <pubDate>Thu, 27 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linux-ubuntu-20-04-cockpit-kurulumu-1656361977/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/linux_ubuntu_20_04_cockpit_kurulumu_1656361977.pdf&#34;&gt;linux_ubuntu_20_04_cockpit_kurulumu_1656361977.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Site to Site IPSEC Aggregated VPN 1717090647</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-site-to-site-ipsec-aggregated-vpn-1717090647/</link>
+      <pubDate>Tue, 25 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-site-to-site-ipsec-aggregated-vpn-1717090647/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Site_to_Site_IPSEC_Aggregated_VPN_1717090647.pdf&#34;&gt;Fortigate_Site_to_Site_IPSEC_Aggregated_VPN_1717090647.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Watchguard XTM25 to M270 1717091189</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/watchguard-xtm25-to-m270-1717091189/</link>
+      <pubDate>Tue, 25 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/watchguard-xtm25-to-m270-1717091189/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Watchguard_XTM25_to_M270_1717091189.pdf&#34;&gt;Watchguard_XTM25_to_M270_1717091189.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Vmware zerine Synology kurulumu 1717090965</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/vmware-zerine-synology-kurulumu-1717090965/</link>
+      <pubDate>Mon, 24 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/vmware-zerine-synology-kurulumu-1717090965/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Vmware_zerine_Synology_kurulumu_1717090965.pdf&#34;&gt;Vmware_zerine_Synology_kurulumu_1717090965.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Firmware Update 1717091338</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/firmware-update-1717091338/</link>
+      <pubDate>Sat, 22 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/firmware-update-1717091338/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Firmware_Update_1717091338.pdf&#34;&gt;Firmware_Update_1717091338.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco Switch Dynamic Vlan Yap land rma Windows NPS ile 1717090828</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-dynamic-vlan-yap-land-rma-windows-nps-ile-1717090828/</link>
+      <pubDate>Fri, 21 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-dynamic-vlan-yap-land-rma-windows-nps-ile-1717090828/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1717090828.pdf&#34;&gt;Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1717090828.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unifi Guest Voucher Uygulamas  1717091300</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/unifi-guest-voucher-uygulamas-1717091300/</link>
+      <pubDate>Thu, 20 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/unifi-guest-voucher-uygulamas-1717091300/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Unifi_Guest_Voucher_Uygulamas__1717091300.pdf&#34;&gt;Unifi_Guest_Voucher_Uygulamas__1717091300.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>VMware VSphere ESXi 8 zerinde Sanal Makine Olu turma 1713506356</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/vmware-vsphere-esxi-8-zerinde-sanal-makine-olu-turma-1713506356/</link>
+      <pubDate>Thu, 20 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/vmware-vsphere-esxi-8-zerinde-sanal-makine-olu-turma-1713506356/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf&#34;&gt;VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Juni0run Linux ile mtihan  1669012299</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/juni0run-linux-ile-mtihan-1669012299/</link>
+      <pubDate>Tue, 18 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/juni0run-linux-ile-mtihan-1669012299/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Juni0run_Linux_ile_mtihan__1669012299.pdf&#34;&gt;Juni0run_Linux_ile_mtihan__1669012299.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Python H zl Bak PDF 1667221991</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/python-h-zl-bak-pdf-1667221991/</link>
+      <pubDate>Sun, 16 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/python-h-zl-bak-pdf-1667221991/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Python_H_zl_Bak_PDF_1667221991.pdf&#34;&gt;Python_H_zl_Bak_PDF_1667221991.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Vmware zerine QNAP kurulumu 1717090981</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/vmware-zerine-qnap-kurulumu-1717090981/</link>
+      <pubDate>Sat, 15 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/vmware-zerine-qnap-kurulumu-1717090981/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Vmware_zerine_QNAP_kurulumu_1717090981.pdf&#34;&gt;Vmware_zerine_QNAP_kurulumu_1717090981.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Topoloji Hk B l m1 DNS B l m2 WebSrv 1717091053</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/topoloji-hk-b-l-m1-dns-b-l-m2-websrv-1717091053/</link>
+      <pubDate>Thu, 13 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/topoloji-hk-b-l-m1-dns-b-l-m2-websrv-1717091053/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf&#34;&gt;Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>B l m6 Firewall switch yap land rma 1717091001</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/b-l-m6-firewall-switch-yap-land-rma-1717091001/</link>
+      <pubDate>Tue, 11 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/b-l-m6-firewall-switch-yap-land-rma-1717091001/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf&#34;&gt;B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Acronis VM Recovery 1717091119</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/acronis-vm-recovery-1717091119/</link>
+      <pubDate>Mon, 10 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/acronis-vm-recovery-1717091119/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Acronis_VM_Recovery_1717091119.pdf&#34;&gt;Acronis_VM_Recovery_1717091119.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Topology Step 2 1715588624</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step-2-1715588624/</link>
+      <pubDate>Mon, 10 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step-2-1715588624/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step_2_1715588624.pdf&#34;&gt;Fortigate_Topology_Step_2_1715588624.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortinet Remote AP 1717090709</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortinet-remote-ap-1717090709/</link>
+      <pubDate>Sun, 09 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortinet-remote-ap-1717090709/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortinet_Remote_AP_1717090709.pdf&#34;&gt;Fortinet_Remote_AP_1717090709.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WAZUH ile WINDOWS da USB S R C LER N ALGILAMA 1713272196</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/wazuh-ile-windows-da-usb-s-r-c-ler-n-algilama-1713272196/</link>
+      <pubDate>Sat, 08 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/wazuh-ile-windows-da-usb-s-r-c-ler-n-algilama-1713272196/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&#34;&gt;WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sophos Geolocation Rule 1717091075</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sophos-geolocation-rule-1717091075/</link>
+      <pubDate>Fri, 07 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sophos-geolocation-rule-1717091075/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sophos_Geolocation_Rule_1717091075.pdf&#34;&gt;Sophos_Geolocation_Rule_1717091075.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Juni0run Linux ile mtihan  1669012292</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/juni0run-linux-ile-mtihan-1669012292/</link>
+      <pubDate>Thu, 06 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/juni0run-linux-ile-mtihan-1669012292/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Juni0run_Linux_ile_mtihan__1669012292.pdf&#34;&gt;Juni0run_Linux_ile_mtihan__1669012292.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sunucu G nl klerinin Analizi Siber Sald r lar n Tespiti 1658838671</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sunucu-g-nl-klerinin-analizi-siber-sald-r-lar-n-tespiti-1658838671/</link>
+      <pubDate>Thu, 06 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sunucu-g-nl-klerinin-analizi-siber-sald-r-lar-n-tespiti-1658838671/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&#34;&gt;Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cyber threat Management</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/cyber-threat-management/</link>
+      <pubDate>Tue, 04 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/cyber-threat-management/</guid>
+      <description>&lt;p&gt;Kaynak PDF: [Cyber threat Management.pdf](/makaleler/Cyber threat Management.pdf)&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Temel Ağ Sızma Testine Giriş</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/temel-ag-sizma-testi-ne-gi-ri-s/</link>
+      <pubDate>Tue, 04 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/temel-ag-sizma-testi-ne-gi-ri-s/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/temel-ag-sizma-testine-giris.pdf&#34;&gt;temel-ag-sizma-testine-giris.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortinet Remote AP 1717090738</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortinet-remote-ap-1717090738/</link>
+      <pubDate>Thu, 30 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortinet-remote-ap-1717090738/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortinet_Remote_AP_1717090738.pdf&#34;&gt;Fortinet_Remote_AP_1717090738.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM FlashStorage 5200 Kurulumu 1717091220</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/ibm-flashstorage-5200-kurulumu-1717091220/</link>
+      <pubDate>Thu, 30 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/ibm-flashstorage-5200-kurulumu-1717091220/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/IBM_FlashStorage_5200_Kurulumu_1717091220.pdf&#34;&gt;IBM_FlashStorage_5200_Kurulumu_1717091220.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Proje K s m 7 TrueNAS yap land rma Veeam Yedekleme 1717090897</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-7-truenas-yap-land-rma-veeam-yedekleme-1717090897/</link>
+      <pubDate>Thu, 30 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-7-truenas-yap-land-rma-veeam-yedekleme-1717090897/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090897.pdf&#34;&gt;Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090897.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SURICATA KURULUM 1716195439</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/suricata-kurulum-1716195439/</link>
+      <pubDate>Thu, 30 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/suricata-kurulum-1716195439/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SURICATA_KURULUM_1716195439.pdf&#34;&gt;SURICATA_KURULUM_1716195439.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title> Analisti El Kitab  1697131643</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/analisti-el-kitab-1697131643/</link>
+      <pubDate>Wed, 29 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/analisti-el-kitab-1697131643/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/_Analisti_El_Kitab__1697131643.pdf&#34;&gt;_Analisti_El_Kitab__1697131643.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Azure Authentication 1717090794</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-azure-authentication-1717090794/</link>
+      <pubDate>Wed, 29 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-azure-authentication-1717090794/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Azure_Authentication_1717090794.pdf&#34;&gt;Fortigate_Azure_Authentication_1717090794.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Block IP 1717091501</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-block-ip-1717091501/</link>
+      <pubDate>Mon, 27 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-block-ip-1717091501/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1717091501.pdf&#34;&gt;Fortigate_Block_IP_1717091501.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Watchguard TplinkAC1200 S2S VPN 1717091247</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/watchguard-tplinkac1200-s2s-vpn-1717091247/</link>
+      <pubDate>Mon, 27 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/watchguard-tplinkac1200-s2s-vpn-1717091247/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Watchguard_TplinkAC1200_S2S_VPN_1717091247.pdf&#34;&gt;Watchguard_TplinkAC1200_S2S_VPN_1717091247.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Transparent Mode 1715167208</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-transparent-mode-1715167208/</link>
+      <pubDate>Sun, 26 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-transparent-mode-1715167208/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Transparent_Mode_1715167208.pdf&#34;&gt;Fortigate_Transparent_Mode_1715167208.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FortinetSecurityFabric 1717090420</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortinetsecurityfabric-1717090420/</link>
+      <pubDate>Sun, 26 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortinetsecurityfabric-1717090420/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/FortinetSecurityFabric_1717090420.pdf&#34;&gt;FortinetSecurityFabric_1717090420.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LIBRENMS KURULUMU 1713246010</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/librenms-kurulumu-1713246010/</link>
+      <pubDate>Sat, 25 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/librenms-kurulumu-1713246010/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/LIBRENMS_KURULUMU_1713246010.pdf&#34;&gt;LIBRENMS_KURULUMU_1713246010.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Siber GÃ¼venlik Stratejisi</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlik-stratejisi/</link>
+      <pubDate>Fri, 24 Oct 2025 10:57:42 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlik-stratejisi/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/siberguvenlik-stratejisi.pdf&#34;&gt;siberguvenlik-stratejisi.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Ã–zet: Bu dokÃ¼manÄ±n notlarÄ±nÄ± buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Topology Step1 1717090357</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step1-1717090357/</link>
+      <pubDate>Thu, 23 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step1-1717090357/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step1_1717090357.pdf&#34;&gt;Fortigate_Topology_Step1_1717090357.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Siber Güvenlik Stratejisi</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlikstratej-s/</link>
+      <pubDate>Sat, 18 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlikstratej-s/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/siberguvenlik-stratejisi.pdf&#34;&gt;siberguvenlik-stratejisi.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco Switch Router AutoBackup 1717090760</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-router-autobackup-1717090760/</link>
+      <pubDate>Fri, 17 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-router-autobackup-1717090760/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Router_AutoBackup_1717090760.pdf&#34;&gt;Cisco_Switch_Router_AutoBackup_1717090760.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Yıkıcı Saldırılara Karşı Korunmak İçin Proaktif Hazırlık ve Güçlendirme</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/y-k-c-sald-r-lara-kars-korunmak-ic-in-proaktif-haz-rl-k-ve-gu-clendirme/</link>
+      <pubDate>Fri, 17 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/y-k-c-sald-r-lara-kars-korunmak-ic-in-proaktif-haz-rl-k-ve-gu-clendirme/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&#34;&gt;yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>B l m3 Zimbra B l m4 Samba4 B l m5 iRedMail 1717091023</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/b-l-m3-zimbra-b-l-m4-samba4-b-l-m5-iredmail-1717091023/</link>
+      <pubDate>Thu, 16 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/b-l-m3-zimbra-b-l-m4-samba4-b-l-m5-iredmail-1717091023/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/B_l_m3_Zimbra_B_l_m4_Samba4_B_l_m5_iRedMail_1717091023.pdf&#34;&gt;B_l_m3_Zimbra_B_l_m4_Samba4_B_l_m5_iRedMail_1717091023.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Block IP 1717090271</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-block-ip-1717090271/</link>
+      <pubDate>Mon, 13 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-block-ip-1717090271/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1717090271.pdf&#34;&gt;Fortigate_Block_IP_1717090271.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Transparent Mode 1717090378</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-transparent-mode-1717090378/</link>
+      <pubDate>Mon, 13 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-transparent-mode-1717090378/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Transparent_Mode_1717090378.pdf&#34;&gt;Fortigate_Transparent_Mode_1717090378.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Picus Acemey Ransomware</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/picus-acemey-ransomware/</link>
+      <pubDate>Mon, 13 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/picus-acemey-ransomware/</guid>
+      <description>&lt;p&gt;Kaynak PDF: [Picus Acemey Ransomware.pdf](/makaleler/Picus Acemey Ransomware.pdf)&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ibm flashsystem 1717091200</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/ibm-flashsystem-1717091200/</link>
+      <pubDate>Fri, 10 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/ibm-flashsystem-1717091200/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Ibm_flashsystem_1717091200.pdf&#34;&gt;Ibm_flashsystem_1717091200.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Performansl T SQL Yaz m ve ndeks Kullan m  1660206636</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/performansl-t-sql-yaz-m-ve-ndeks-kullan-m-1660206636/</link>
+      <pubDate>Fri, 10 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/performansl-t-sql-yaz-m-ve-ndeks-kullan-m-1660206636/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Performansl_T_SQL_Yaz_m_ve_ndeks_Kullan_m__1660206636.pdf&#34;&gt;Performansl_T_SQL_Yaz_m_ve_ndeks_Kullan_m__1660206636.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Proje K s m 8 Zimbra AD Entegrasyonu 1717090879</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-8-zimbra-ad-entegrasyonu-1717090879/</link>
+      <pubDate>Fri, 10 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-8-zimbra-ad-entegrasyonu-1717090879/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_8_Zimbra_AD_Entegrasyonu_1717090879.pdf&#34;&gt;Proje_K_s_m_8_Zimbra_AD_Entegrasyonu_1717090879.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Active Directory Tier Model 1667880767</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/active-directory-tier-model-1667880767/</link>
+      <pubDate>Thu, 09 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/active-directory-tier-model-1667880767/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Active_Directory_Tier_Model_1667880767.pdf&#34;&gt;Active_Directory_Tier_Model_1667880767.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Proje K s m 7 TrueNAS yap land rma Veeam Yedekleme 1717090905</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-7-truenas-yap-land-rma-veeam-yedekleme-1717090905/</link>
+      <pubDate>Thu, 09 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/proje-k-s-m-7-truenas-yap-land-rma-veeam-yedekleme-1717090905/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090905.pdf&#34;&gt;Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090905.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate 1716213229</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-1716213229/</link>
+      <pubDate>Sun, 05 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-1716213229/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_1716213229.pdf&#34;&gt;Fortigate_1716213229.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/siber-guvenlik-ve-savunma-farkindalik-ve-caydiricilik/</link>
+      <pubDate>Sun, 05 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/siber-guvenlik-ve-savunma-farkindalik-ve-caydiricilik/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&#34;&gt;Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>1725438535580</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/1725438535580/</link>
+      <pubDate>Sat, 04 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/1725438535580/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/1725438535580.pdf&#34;&gt;1725438535580.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>dhcp snooping nedir 1705521343</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/dhcp-snooping-nedir-1705521343/</link>
+      <pubDate>Fri, 03 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/dhcp-snooping-nedir-1705521343/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/dhcp_snooping_nedir_1705521343.pdf&#34;&gt;dhcp_snooping_nedir_1705521343.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Block IP 1716377625</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-block-ip-1716377625/</link>
+      <pubDate>Fri, 03 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-block-ip-1716377625/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1716377625.pdf&#34;&gt;Fortigate_Block_IP_1716377625.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sophos NAT 1717091099</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sophos-nat-1717091099/</link>
+      <pubDate>Fri, 03 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sophos-nat-1717091099/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sophos_NAT_1717091099.pdf&#34;&gt;Sophos_NAT_1717091099.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SBS2011 to SRV2016 1717091169</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sbs2011-to-srv2016-1717091169/</link>
+      <pubDate>Thu, 02 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sbs2011-to-srv2016-1717091169/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SBS2011_to_SRV2016_1717091169.pdf&#34;&gt;SBS2011_to_SRV2016_1717091169.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate Topology Step 2 1717090337</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step-2-1717090337/</link>
+      <pubDate>Wed, 01 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step-2-1717090337/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step_2_1717090337.pdf&#34;&gt;Fortigate_Topology_Step_2_1717090337.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortigate SDWAN Site to Site IPSEC VPN 1717090490</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortigate-sdwan-site-to-site-ipsec-vpn-1717090490/</link>
+      <pubDate>Tue, 30 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortigate-sdwan-site-to-site-ipsec-vpn-1717090490/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_SDWAN_Site_to_Site_IPSEC_VPN_1717090490.pdf&#34;&gt;Fortigate_SDWAN_Site_to_Site_IPSEC_VPN_1717090490.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco Switch zerinde Temel Komutlar 1712228584</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-zerinde-temel-komutlar-1712228584/</link>
+      <pubDate>Mon, 29 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-zerinde-temel-komutlar-1712228584/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_zerinde_Temel_Komutlar_1712228584.pdf&#34;&gt;Cisco_Switch_zerinde_Temel_Komutlar_1712228584.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortilink 1717090400</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/fortilink-1717090400/</link>
+      <pubDate>Mon, 29 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/fortilink-1717090400/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortilink_1717090400.pdf&#34;&gt;Fortilink_1717090400.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco Switch Dynamic Vlan Yap land rma Windows NPS ile 1658908794</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-dynamic-vlan-yap-land-rma-windows-nps-ile-1658908794/</link>
+      <pubDate>Sat, 27 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/cisco-switch-dynamic-vlan-yap-land-rma-windows-nps-ile-1658908794/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1658908794.pdf&#34;&gt;Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1658908794.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Switch ve Router Temel Ayarlar 1646070988</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/switch-ve-router-temel-ayarlar-1646070988/</link>
+      <pubDate>Fri, 26 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/switch-ve-router-temel-ayarlar-1646070988/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Switch_ve_Router_Temel_Ayarlar_1646070988.pdf&#34;&gt;Switch_ve_Router_Temel_Ayarlar_1646070988.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PALO ALTO FIREWALL KURULUMU 1663243055</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/palo-alto-firewall-kurulumu-1663243055/</link>
+      <pubDate>Tue, 23 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/palo-alto-firewall-kurulumu-1663243055/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/PALO_ALTO_FIREWALL_KURULUMU_1663243055.pdf&#34;&gt;PALO_ALTO_FIREWALL_KURULUMU_1663243055.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Veeam Backup Validator 1704099605</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/veeam-backup-validator-1704099605/</link>
+      <pubDate>Sun, 21 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/veeam-backup-validator-1704099605/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Veeam_Backup_Validator_1704099605.pdf&#34;&gt;Veeam_Backup_Validator_1704099605.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SOPHOS VLAN DHCP POLICY OLU TURMA 1654718773</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sophos-vlan-dhcp-policy-olu-turma-1654718773/</link>
+      <pubDate>Sat, 20 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sophos-vlan-dhcp-policy-olu-turma-1654718773/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SOPHOS_VLAN_DHCP_POLICY_OLU_TURMA_1654718773.pdf&#34;&gt;SOPHOS_VLAN_DHCP_POLICY_OLU_TURMA_1654718773.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SQL H zl Referans 1716196492</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sql-h-zl-referans-1716196492/</link>
+      <pubDate>Sat, 20 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sql-h-zl-referans-1716196492/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_H_zl_Referans_1716196492.pdf&#34;&gt;SQL_H_zl_Referans_1716196492.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Switch ve Router Temel Ayarlar 1646071433</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/switch-ve-router-temel-ayarlar-1646071433/</link>
+      <pubDate>Sat, 20 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/switch-ve-router-temel-ayarlar-1646071433/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Switch_ve_Router_Temel_Ayarlar_1646071433.pdf&#34;&gt;Switch_ve_Router_Temel_Ayarlar_1646071433.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>YazbelPythonProgramlamaDiliBelgeleri</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/yazbelpythonprogramlamadilibelgeleri/</link>
+      <pubDate>Sat, 20 Sep 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/yazbelpythonprogramlamadilibelgeleri/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/YazbelPythonProgramlamaDiliBelgeleri.pdf&#34;&gt;YazbelPythonProgramlamaDiliBelgeleri.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

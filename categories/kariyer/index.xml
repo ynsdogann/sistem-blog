@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kariyer on Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/categories/kariyer/</link>
+    <description>Recent content in Kariyer on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Fri, 12 Dec 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/categories/kariyer/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LinkedIn Notlar</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linkedin-notlar/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linkedin-notlar/</guid>
+      <description>&lt;p&gt;LinkedIn profilimde paylaştığım kısa notlar ve öne çıkan başlıklar:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Günlük sistem/devops ipuçları.&lt;/li&gt;
+&lt;li&gt;Karşılaşılan incident’lardan çıkarımlar.&lt;/li&gt;
+&lt;li&gt;Otomasyon, gözlemlenebilirlik ve güvenlik pratikleri.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Daha fazlası için profilim:
+&lt;a href=&#34;https://www.linkedin.com/in/yunusdogann/&#34;&gt;https://www.linkedin.com/in/yunusdogann/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

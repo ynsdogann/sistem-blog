@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sistem on Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/categories/sistem/</link>
+    <description>Recent content in Sistem on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Fri, 12 Dec 2025 10:21:45 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/categories/sistem/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nginx Kurulum Notları</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/nginx-kurulum-notlari/</link>
+      <pubDate>Fri, 12 Dec 2025 10:21:45 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/nginx-kurulum-notlari/</guid>
+      <description>&lt;p&gt;Nginx kurulumunda dikkat ettiğim temel adımların kısa özeti:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Paketlerin güncellenmesi ve Nginx kurulumu.&lt;/li&gt;
+&lt;li&gt;Servisin otomatik başlaması için enable edilmesi.&lt;/li&gt;
+&lt;li&gt;Varsayılan site yerine kendi site konfigürasyonumun eklenmesi.&lt;/li&gt;
+&lt;li&gt;Basit bir health-check ile servis doğrulaması.&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>LinkedIn Notlar</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linkedin-notlar/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linkedin-notlar/</guid>
+      <description>&lt;p&gt;LinkedIn profilimde paylaştığım kısa notlar ve öne çıkan başlıklar:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Günlük sistem/devops ipuçları.&lt;/li&gt;
+&lt;li&gt;Karşılaşılan incident’lardan çıkarımlar.&lt;/li&gt;
+&lt;li&gt;Otomasyon, gözlemlenebilirlik ve güvenlik pratikleri.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Daha fazlası için profilim:
+&lt;a href=&#34;https://www.linkedin.com/in/yunusdogann/&#34;&gt;https://www.linkedin.com/in/yunusdogann/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux Temel Komutlar</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/linux-temel-komutlar/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/linux-temel-komutlar/</guid>
+      <description>&lt;p&gt;Sık kullandığım temel Linux komutları için hızlı bir özet:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;ls&lt;/code&gt;, &lt;code&gt;cd&lt;/code&gt;, &lt;code&gt;pwd&lt;/code&gt;: Dizin gezinme ve listeleme.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;cat&lt;/code&gt;, &lt;code&gt;less&lt;/code&gt;, &lt;code&gt;tail -f&lt;/code&gt;: Dosya içeriği ve log takibi.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;grep&lt;/code&gt;, &lt;code&gt;find&lt;/code&gt;, &lt;code&gt;rg&lt;/code&gt;: Metin arama ve dosya bulma.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tar&lt;/code&gt;, &lt;code&gt;gzip&lt;/code&gt;, &lt;code&gt;zip&lt;/code&gt;: Arşiv ve sıkıştırma.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;systemctl&lt;/code&gt;, &lt;code&gt;journalctl&lt;/code&gt;: Servis yönetimi ve log inceleme.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;ss -tulnp&lt;/code&gt;, &lt;code&gt;nc&lt;/code&gt;, &lt;code&gt;curl&lt;/code&gt;: Ağ bağlantı testleri.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

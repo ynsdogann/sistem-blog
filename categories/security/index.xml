@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Security on Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/categories/security/</link>
+    <description>Recent content in Security on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Sun, 07 Dec 2025 10:57:42 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/categories/security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>YÄ±kÄ±cÄ± SaldÄ±rÄ±lara KarÅŸÄ± Korunmak iÃ§in Proaktif HazÄ±rlÄ±k ve GÃ¼Ã§lendirme</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme/</link>
+      <pubDate>Sun, 07 Dec 2025 10:57:42 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&#34;&gt;yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Ã–zet: Bu dokÃ¼manÄ±n notlarÄ±nÄ± buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WAZUH ile WINDOWS da USB S R C LER N ALGILAMA 1713272196</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/wazuh-ile-windows-da-usb-s-r-c-ler-n-algilama-1713272196/</link>
+      <pubDate>Sat, 08 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/wazuh-ile-windows-da-usb-s-r-c-ler-n-algilama-1713272196/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&#34;&gt;WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sunucu G nl klerinin Analizi Siber Sald r lar n Tespiti 1658838671</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/sunucu-g-nl-klerinin-analizi-siber-sald-r-lar-n-tespiti-1658838671/</link>
+      <pubDate>Thu, 06 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/sunucu-g-nl-klerinin-analizi-siber-sald-r-lar-n-tespiti-1658838671/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&#34;&gt;Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cyber threat Management</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/cyber-threat-management/</link>
+      <pubDate>Tue, 04 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/cyber-threat-management/</guid>
+      <description>&lt;p&gt;Kaynak PDF: [Cyber threat Management.pdf](/makaleler/Cyber threat Management.pdf)&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Temel Ağ Sızma Testine Giriş</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/temel-ag-sizma-testi-ne-gi-ri-s/</link>
+      <pubDate>Tue, 04 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/temel-ag-sizma-testi-ne-gi-ri-s/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/temel-ag-sizma-testine-giris.pdf&#34;&gt;temel-ag-sizma-testine-giris.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SURICATA KURULUM 1716195439</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/suricata-kurulum-1716195439/</link>
+      <pubDate>Thu, 30 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/suricata-kurulum-1716195439/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SURICATA_KURULUM_1716195439.pdf&#34;&gt;SURICATA_KURULUM_1716195439.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Siber GÃ¼venlik Stratejisi</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlik-stratejisi/</link>
+      <pubDate>Fri, 24 Oct 2025 10:57:42 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlik-stratejisi/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/siberguvenlik-stratejisi.pdf&#34;&gt;siberguvenlik-stratejisi.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Ã–zet: Bu dokÃ¼manÄ±n notlarÄ±nÄ± buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Siber Güvenlik Stratejisi</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlikstratej-s/</link>
+      <pubDate>Sat, 18 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/siberguvenlikstratej-s/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/siberguvenlik-stratejisi.pdf&#34;&gt;siberguvenlik-stratejisi.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Picus Acemey Ransomware</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/picus-acemey-ransomware/</link>
+      <pubDate>Mon, 13 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/picus-acemey-ransomware/</guid>
+      <description>&lt;p&gt;Kaynak PDF: [Picus Acemey Ransomware.pdf](/makaleler/Picus Acemey Ransomware.pdf)&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/siber-guvenlik-ve-savunma-farkindalik-ve-caydiricilik/</link>
+      <pubDate>Sun, 05 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/siber-guvenlik-ve-savunma-farkindalik-ve-caydiricilik/</guid>
+      <description>&lt;p&gt;Kaynak PDF: &lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&#34;&gt;Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

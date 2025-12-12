@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Arşiv on Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/categories/ar%C5%9Fiv/</link>
+    <description>Recent content in Arşiv on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Fri, 12 Dec 2025 00:00:00 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/categories/ar%C5%9Fiv/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PDF Kategori Listesi</title>
+      <link>https://ynsdogann.github.io/sistem-blog/posts/pdf-kategori-listesi/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/posts/pdf-kategori-listesi/</guid>
+      <description>&lt;p&gt;Aşağıdaki PDF notlarını konu başlıklarına göre grupladım. Dosyalar static/makaleler/ altındadır; bağlantılar doğrudan PDFlere gider.&lt;/p&gt;
+&lt;h2 id=&#34;ağ--switch--router&#34;&gt;Ağ / Switch / Router&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_zerinde_Temel_Komutlar_1712228584.pdf&#34;&gt;Cisco_Switch_zerinde_Temel_Komutlar_1712228584.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Switch_ve_Router_Temel_Ayarlar_1646070988.pdf&#34;&gt;Switch_ve_Router_Temel_Ayarlar_1646070988.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Switch_ve_Router_Temel_Ayarlar_1646071433.pdf&#34;&gt;Switch_ve_Router_Temel_Ayarlar_1646071433.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/dhcp_snooping_nedir_1705521343.pdf&#34;&gt;dhcp_snooping_nedir_1705521343.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf&#34;&gt;B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Router_AutoBackup_1717090760.pdf&#34;&gt;Cisco_Switch_Router_AutoBackup_1717090760.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1658908794.pdf&#34;&gt;Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1658908794.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1717090828.pdf&#34;&gt;Cisco_Switch_Dynamic_Vlan_Yap_land_rma_Windows_NPS_ile_1717090828.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf&#34;&gt;Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/For_Network_Engineers__1714365606.pdf&#34;&gt;For_Network_Engineers__1714365606.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/1725438535580.pdf&#34;&gt;1725438535580.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;firewall--vpn-fortigate-palo-alto-sophos-watchguard&#34;&gt;Firewall &amp;amp; VPN (Fortigate, Palo Alto, Sophos, WatchGuard)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/PALO_ALTO_FIREWALL_KURULUMU_1663243055.pdf&#34;&gt;PALO_ALTO_FIREWALL_KURULUMU_1663243055.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_1716213229.pdf&#34;&gt;Fortigate_1716213229.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Azure_Authentication_1717090794.pdf&#34;&gt;Fortigate_Azure_Authentication_1717090794.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1716377625.pdf&#34;&gt;Fortigate_Block_IP_1716377625.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1717090271.pdf&#34;&gt;Fortigate_Block_IP_1717090271.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Block_IP_1717091501.pdf&#34;&gt;Fortigate_Block_IP_1717091501.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Dual_ISP_ve_SDWAN_ile_ADVPN_1717090461.pdf&#34;&gt;Fortigate_Dual_ISP_ve_SDWAN_ile_ADVPN_1717090461.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_SDWAN_Site_to_Site_IPSEC_VPN_1717090490.pdf&#34;&gt;Fortigate_SDWAN_Site_to_Site_IPSEC_VPN_1717090490.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Site_to_Site_IPSEC_Aggregated_VPN_1717090647.pdf&#34;&gt;Fortigate_Site_to_Site_IPSEC_Aggregated_VPN_1717090647.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step1_1717090357.pdf&#34;&gt;Fortigate_Topology_Step1_1717090357.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step_2_1715588624.pdf&#34;&gt;Fortigate_Topology_Step_2_1715588624.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step_2_1717090337.pdf&#34;&gt;Fortigate_Topology_Step_2_1717090337.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step3_1715762062.pdf&#34;&gt;Fortigate_Topology_Step3_1715762062.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Topology_Step3_1717091382.pdf&#34;&gt;Fortigate_Topology_Step3_1717091382.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Transparent_Mode_1715167208.pdf&#34;&gt;Fortigate_Transparent_Mode_1715167208.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortigate_Transparent_Mode_1717090378.pdf&#34;&gt;Fortigate_Transparent_Mode_1717090378.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortilink_1717090400.pdf&#34;&gt;Fortilink_1717090400.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/FortinetSecurityFabric_1717090420.pdf&#34;&gt;FortinetSecurityFabric_1717090420.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortinet_Remote_AP_1717090709.pdf&#34;&gt;Fortinet_Remote_AP_1717090709.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Fortinet_Remote_AP_1717090738.pdf&#34;&gt;Fortinet_Remote_AP_1717090738.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sophos_Geolocation_Rule_1717091075.pdf&#34;&gt;Sophos_Geolocation_Rule_1717091075.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sophos_NAT_1717091099.pdf&#34;&gt;Sophos_NAT_1717091099.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SOPHOS_VLAN_DHCP_POLICY_OLU_TURMA_1654718773.pdf&#34;&gt;SOPHOS_VLAN_DHCP_POLICY_OLU_TURMA_1654718773.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Watchguard_TplinkAC1200_S2S_VPN_1717091247.pdf&#34;&gt;Watchguard_TplinkAC1200_S2S_VPN_1717091247.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Watchguard_XTM25_to_M270_1717091189.pdf&#34;&gt;Watchguard_XTM25_to_M270_1717091189.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;güvenlik--izleme--sızma-testi&#34;&gt;Güvenlik / İzleme / Sızma Testi&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cyber%20threat%20Management.pdf&#34;&gt;Cyber threat Management.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Picus%20Acemey%20Ransomware.pdf&#34;&gt;Picus Acemey Ransomware.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&#34;&gt;Siber-Guvenlik-ve-Savunma-Farkindalik-ve-Caydiricilik.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/siberguvenlik-stratejisi.pdf&#34;&gt;siberguvenlik-stratejisi.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&#34;&gt;yikici-saldirilara-karsi-korunmak-icin-proaktif-hazirlik-ve-guclendirme.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&#34;&gt;Sunucu_G_nl_klerinin_Analizi_Siber_Sald_r_lar_n_Tespiti_1658838671.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/temel-ag-sizma-testine-giris.pdf&#34;&gt;temel-ag-sizma-testine-giris.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SURICATA_KURULUM_1716195439.pdf&#34;&gt;SURICATA_KURULUM_1716195439.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&#34;&gt;WAZUH_ile_WINDOWS_da_USB_S_R_C_LER_N_ALGILAMA_1713272196.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;sanallaştırma--depolama--yedekleme&#34;&gt;Sanallaştırma / Depolama / Yedekleme&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf&#34;&gt;VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Vmware_zerine_QNAP_kurulumu_1717090981.pdf&#34;&gt;Vmware_zerine_QNAP_kurulumu_1717090981.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Vmware_zerine_Synology_kurulumu_1717090965.pdf&#34;&gt;Vmware_zerine_Synology_kurulumu_1717090965.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/IBM_FlashStorage_5200_Kurulumu_1717091220.pdf&#34;&gt;IBM_FlashStorage_5200_Kurulumu_1717091220.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Ibm_flashsystem_1717091200.pdf&#34;&gt;Ibm_flashsystem_1717091200.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090897.pdf&#34;&gt;Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090897.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090905.pdf&#34;&gt;Proje_K_s_m_7_TrueNAS_yap_land_rma_Veeam_Yedekleme_1717090905.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Acronis_VM_Recovery_1717091119.pdf&#34;&gt;Acronis_VM_Recovery_1717091119.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Veeam_Backup_Validator_1704099605.pdf&#34;&gt;Veeam_Backup_Validator_1704099605.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;windows--active-directory&#34;&gt;Windows / Active Directory&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Active_Directory_Tier_Model_1667880767.pdf&#34;&gt;Active_Directory_Tier_Model_1667880767.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SBS2011_to_SRV2016_1717091169.pdf&#34;&gt;SBS2011_to_SRV2016_1717091169.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;e-posta--işbirliği--servisler&#34;&gt;E-posta / İşbirliği / Servisler&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/B_l_m3_Zimbra_B_l_m4_Samba4_B_l_m5_iRedMail_1717091023.pdf&#34;&gt;B_l_m3_Zimbra_B_l_m4_Samba4_B_l_m5_iRedMail_1717091023.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_8_Zimbra_AD_Entegrasyonu_1717090879.pdf&#34;&gt;Proje_K_s_m_8_Zimbra_AD_Entegrasyonu_1717090879.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Proje_K_s_m_9_Nextcloud_Kurulumu_AD_Entegrasyonu_1717090862.pdf&#34;&gt;Proje_K_s_m_9_Nextcloud_Kurulumu_AD_Entegrasyonu_1717090862.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Unifi_Guest_Voucher_Uygulamas__1717091268.pdf&#34;&gt;Unifi_Guest_Voucher_Uygulamas__1717091268.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Unifi_Guest_Voucher_Uygulamas__1717091300.pdf&#34;&gt;Unifi_Guest_Voucher_Uygulamas__1717091300.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;linux--izleme--otomasyon&#34;&gt;Linux / İzleme / Otomasyon&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Juni0run_Linux_ile_mtihan__1669012292.pdf&#34;&gt;Juni0run_Linux_ile_mtihan__1669012292.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Juni0run_Linux_ile_mtihan__1669012299.pdf&#34;&gt;Juni0run_Linux_ile_mtihan__1669012299.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/linux_ubuntu_20_04_cockpit_kurulumu_1656361977.pdf&#34;&gt;linux_ubuntu_20_04_cockpit_kurulumu_1656361977.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/LIBRENMS_KURULUMU_1713246010.pdf&#34;&gt;LIBRENMS_KURULUMU_1713246010.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Python_H_zl_Bak_PDF_1667221991.pdf&#34;&gt;Python_H_zl_Bak_PDF_1667221991.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/YazbelPythonProgramlamaDiliBelgeleri.pdf&#34;&gt;YazbelPythonProgramlamaDiliBelgeleri.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Firmware_Update_1717091338.pdf&#34;&gt;Firmware_Update_1717091338.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;sql--veritabanı&#34;&gt;SQL / Veritabanı&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Microsoft_SQL_Server_Sistem_Veri_Tabanlar__1663407827.pdf&#34;&gt;Microsoft_SQL_Server_Sistem_Veri_Tabanlar__1663407827.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Performansl_T_SQL_Yaz_m_ve_ndeks_Kullan_m__1660206636.pdf&#34;&gt;Performansl_T_SQL_Yaz_m_ve_ndeks_Kullan_m__1660206636.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_El_Kitab__1665431088.pdf&#34;&gt;SQL_El_Kitab__1665431088.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_H_zl_Referans_1716196492.pdf&#34;&gt;SQL_H_zl_Referans_1716196492.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/SQL_Komutlar(1).pdf&#34;&gt;SQL_Komutlar(1).pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;rehber--genel&#34;&gt;Rehber / Genel&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/_Analisti_El_Kitab__1697131643.pdf&#34;&gt;_Analisti_El_Kitab__1697131643.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Cyber%20threat%20Management.pdf&#34;&gt;Cyber threat Management.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Picus%20Acemey%20Ransomware.pdf&#34;&gt;Picus Acemey Ransomware.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/Firmware_Update_1717091338.pdf&#34;&gt;Firmware_Update_1717091338.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ynsdogann.github.io/sistem-blog/makaleler/1725438535580.pdf&#34;&gt;1725438535580.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

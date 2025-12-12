@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kategoriler on Sistem Mühendisi Notları</title>
+    <link>https://ynsdogann.github.io/sistem-blog/categories/</link>
+    <description>Recent content in Kategoriler on Sistem Mühendisi Notları</description>
+    <generator>Hugo -- 0.149.0</generator>
+    <language>tr-tr</language>
+    <lastBuildDate>Fri, 12 Dec 2025 10:21:45 +0300</lastBuildDate>
+    <atom:link href="https://ynsdogann.github.io/sistem-blog/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nginx</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/nginx/</link>
+      <pubDate>Fri, 12 Dec 2025 10:21:45 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/nginx/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sistem</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/sistem/</link>
+      <pubDate>Fri, 12 Dec 2025 10:21:45 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/sistem/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Arşiv</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/ar%C5%9Fiv/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/ar%C5%9Fiv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kariyer</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/kariyer/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/kariyer/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/linux/</link>
+      <pubDate>Fri, 12 Dec 2025 00:00:00 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/linux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Collaboration</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/collaboration/</link>
+      <pubDate>Thu, 11 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/collaboration/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SQL-Database</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/sql-database/</link>
+      <pubDate>Wed, 10 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/sql-database/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Firewall-VPN</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/firewall-vpn/</link>
+      <pubDate>Sun, 07 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/firewall-vpn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Network</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/network/</link>
+      <pubDate>Sun, 07 Dec 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/network/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Security</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/security/</link>
+      <pubDate>Sun, 07 Dec 2025 10:57:42 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/security/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux-Ops</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/linux-ops/</link>
+      <pubDate>Thu, 27 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/linux-ops/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Virtualization-Backup</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/virtualization-backup/</link>
+      <pubDate>Mon, 24 Nov 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/virtualization-backup/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rehber</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/rehber/</link>
+      <pubDate>Wed, 29 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/rehber/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Windows-AD</title>
+      <link>https://ynsdogann.github.io/sistem-blog/categories/windows-ad/</link>
+      <pubDate>Thu, 09 Oct 2025 11:37:19 +0300</pubDate>
+      <guid>https://ynsdogann.github.io/sistem-blog/categories/windows-ad/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head>
+	<meta name="generator" content="Hugo 0.149.0"><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Sistem Mühendisi Notları</title>
+
+<meta name="description" content="">
+<meta name="author" content="">
+<link rel="canonical" href="https://ynsdogann.github.io/sistem-blog/">
+<link crossorigin="anonymous" href="/sistem-blog/assets/css/stylesheet.6917c33f752d2902fcce2943406f60cb76591197ba6ecc2dbfb6451ea7fa304e.css" integrity="sha256-aRfDP3UtKQL8zilDQG9gy3ZZEZe6bswtv7ZFHqf6ME4=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://ynsdogann.github.io/sistem-blog/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://ynsdogann.github.io/sistem-blog/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://ynsdogann.github.io/sistem-blog/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://ynsdogann.github.io/sistem-blog/apple-touch-icon.png">
+<link rel="mask-icon" href="https://ynsdogann.github.io/sistem-blog/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="https://ynsdogann.github.io/sistem-blog/index.xml" title="rss">
+<link rel="alternate" hreflang="en" href="https://ynsdogann.github.io/sistem-blog/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="https://ynsdogann.github.io/sistem-blog/">
+  <meta property="og:site_name" content="Sistem Mühendisi Notları">
+  <meta property="og:title" content="Sistem Mühendisi Notları">
+  <meta property="og:locale" content="tr-tr">
+  <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sistem Mühendisi Notları">
+<meta name="twitter:description" content="">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Sistem Mühendisi Notları",
+  "url": "https://ynsdogann.github.io/sistem-blog/",
+  "description": "",
+  "logo": "https://ynsdogann.github.io/sistem-blog/favicon.ico",
+  "sameAs": [
+      
+  ]
+}
+</script>
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://ynsdogann.github.io/sistem-blog/" accesskey="h" title="Sistem Mühendisi Notları (Alt + H)">Sistem Mühendisi Notları</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://ynsdogann.github.io/sistem-blog/" title="Anasayfa">
+                    <span class="active">Anasayfa</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ynsdogann.github.io/sistem-blog/posts/" title="Notlar/Blog">
+                    <span>Notlar/Blog</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ynsdogann.github.io/sistem-blog/about/" title="Hakkımda">
+                    <span>Hakkımda</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://ynsdogann.github.io/sistem-blog/categories/" title="Kategoriler">
+                    <span>Kategoriler</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Unifi Guest Voucher Uygulamas  1717091300
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Unifi_Guest_Voucher_Uygulamas__1717091300.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-20 11:37:19 +0300 +03'>November 20, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Unifi Guest Voucher Uygulamas  1717091300" href="https://ynsdogann.github.io/sistem-blog/posts/unifi-guest-voucher-uygulamas-1717091300/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">VMware VSphere ESXi 8 zerinde Sanal Makine Olu turma 1713506356
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: VMware_VSphere_ESXi_8_zerinde_Sanal_Makine_Olu_turma_1713506356.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-20 11:37:19 +0300 +03'>November 20, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to VMware VSphere ESXi 8 zerinde Sanal Makine Olu turma 1713506356" href="https://ynsdogann.github.io/sistem-blog/posts/vmware-vsphere-esxi-8-zerinde-sanal-makine-olu-turma-1713506356/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Juni0run Linux ile mtihan  1669012299
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Juni0run_Linux_ile_mtihan__1669012299.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-18 11:37:19 +0300 +03'>November 18, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Juni0run Linux ile mtihan  1669012299" href="https://ynsdogann.github.io/sistem-blog/posts/juni0run-linux-ile-mtihan-1669012299/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Python H zl Bak PDF 1667221991
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Python_H_zl_Bak_PDF_1667221991.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-16 11:37:19 +0300 +03'>November 16, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Python H zl Bak PDF 1667221991" href="https://ynsdogann.github.io/sistem-blog/posts/python-h-zl-bak-pdf-1667221991/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Vmware zerine QNAP kurulumu 1717090981
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Vmware_zerine_QNAP_kurulumu_1717090981.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-15 11:37:19 +0300 +03'>November 15, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Vmware zerine QNAP kurulumu 1717090981" href="https://ynsdogann.github.io/sistem-blog/posts/vmware-zerine-qnap-kurulumu-1717090981/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Topoloji Hk B l m1 DNS B l m2 WebSrv 1717091053
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Topoloji_Hk_B_l_m1_DNS_B_l_m2_WebSrv_1717091053.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-13 11:37:19 +0300 +03'>November 13, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Topoloji Hk B l m1 DNS B l m2 WebSrv 1717091053" href="https://ynsdogann.github.io/sistem-blog/posts/topoloji-hk-b-l-m1-dns-b-l-m2-websrv-1717091053/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">B l m6 Firewall switch yap land rma 1717091001
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: B_l_m6_Firewall_switch_yap_land_rma_1717091001.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-11 11:37:19 +0300 +03'>November 11, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to B l m6 Firewall switch yap land rma 1717091001" href="https://ynsdogann.github.io/sistem-blog/posts/b-l-m6-firewall-switch-yap-land-rma-1717091001/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Acronis VM Recovery 1717091119
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Acronis_VM_Recovery_1717091119.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-10 11:37:19 +0300 +03'>November 10, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Acronis VM Recovery 1717091119" href="https://ynsdogann.github.io/sistem-blog/posts/acronis-vm-recovery-1717091119/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Fortigate Topology Step 2 1715588624
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Fortigate_Topology_Step_2_1715588624.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-10 11:37:19 +0300 +03'>November 10, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Fortigate Topology Step 2 1715588624" href="https://ynsdogann.github.io/sistem-blog/posts/fortigate-topology-step-2-1715588624/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Fortinet Remote AP 1717090709
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kaynak PDF: Fortinet_Remote_AP_1717090709.pdf
+Özet: Bu dokümanın notlarını buraya ekleyebilirsiniz.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-11-09 11:37:19 +0300 +03'>November 9, 2025</span>&nbsp;·&nbsp;<span>1 min</span></footer>
+  <a class="entry-link" aria-label="post link to Fortinet Remote AP 1717090709" href="https://ynsdogann.github.io/sistem-blog/posts/fortinet-remote-ap-1717090709/"></a>
+</article>
+<footer class="page-footer">
+  <nav class="pagination">
+    <a class="prev" href="https://ynsdogann.github.io/sistem-blog/page/2/">
+      «&nbsp;Prev&nbsp;
+    </a>
+    <a class="next" href="https://ynsdogann.github.io/sistem-blog/page/4/">Next&nbsp;&nbsp;»
+    </a>
+  </nav>
+</footer>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2025 <a href="https://ynsdogann.github.io/sistem-blog/">Sistem Mühendisi Notları</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
